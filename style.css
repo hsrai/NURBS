@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    background-color: #111;
+    color: #eee;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+
+#ui-overlay {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.7);
+    border-left: 4px solid #3498db;
+    pointer-events: none;
+    z-index: 10;
+}
+
+h1 {
+    font-size: 1.1rem;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#status {
+    font-size: 0.9rem;
+    margin-top: 5px;
+    color: #bdc3c7;
+}
+
+#current-state {
+    color: #3498db;
+    font-weight: bold;
+}
